@@ -33,3 +33,14 @@ yarn-error.log*
 Thumbs.db
 .vscode/
 .idea/
+
+
+# Python automation
+qa-automation/venv/
+qa-automation/__pycache__/
+qa-automation/.pytest_cache/
+*.pyc
+
+# Test reports
+qa-automation/test-results/
+qa-automation/playwright-report/
